@@ -1,0 +1,12 @@
+kind: CommonRiskScale
+levels:
+  - name: CR.VeryLow
+    title: Very low
+  - name: CR.Low
+    title: Low
+  - name: CR.Medium
+    title: Medium
+  - name: CR.High
+    title: High
+  - name: CR.Critical
+    title: Critical

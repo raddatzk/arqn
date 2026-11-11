@@ -1,0 +1,17 @@
+kind: Component
+name: MainBoard
+title: Main board of the hub
+type: Hardware
+parts:
+  - name: HubSoC
+    title: System on chip that runs the firmware
+  - name: FlashMemory
+    title: Flash memory of the hub
+    stores:
+      - HubCredential
+      - AutomationRule
+  - name: HubRadio
+    title: Zigbee radio of the hub
+    instanceOf: RadioChip
+  - name: HubWifi
+    title: Wi-Fi module that connects the hub to the home network

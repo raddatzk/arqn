@@ -1,0 +1,13 @@
+kind: AttackStep
+name: AS.Radio.Jam
+title: Jam the 2.4 GHz band near the device
+threatClass: DenialOfService
+actsOn:
+  - Zigbee
+feasibility:
+  ET: Day
+  SE: Layman
+  KoIC: Public
+  WoO: Easy
+  Eq: Standard
+mitigatedBy: C.Hub.Supervision

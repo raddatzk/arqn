@@ -1,0 +1,19 @@
+kind: LikelihoodFactor
+name: ET
+title: Elapsed time
+levels:
+  - name: Day
+    title: ≤ 1 day
+    value: 0
+  - name: Week
+    title: ≤ 1 week
+    value: 1
+  - name: Month
+    title: ≤ 1 month
+    value: 4
+  - name: HalfYear
+    title: ≤ 6 months
+    value: 17
+  - name: MoreThanHalfYear
+    title: "> 6 months"
+    value: 19

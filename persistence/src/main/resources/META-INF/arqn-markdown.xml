@@ -1,0 +1,6 @@
+<idea-plugin>
+  <extensions defaultExtensionNs="com.intellij">
+    <gotoDeclarationHandler implementation="arqn.editor.LinkGotoDeclarationHandler" order="first"/>
+    <completion.contributor language="Markdown" implementationClass="arqn.editor.LinkCompletionContributor"/>
+  </extensions>
+</idea-plugin>

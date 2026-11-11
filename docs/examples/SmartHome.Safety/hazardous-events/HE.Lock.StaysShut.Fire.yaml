@@ -1,0 +1,11 @@
+kind: HazardousEvent
+name: HE.Lock.StaysShut.Fire
+title: The lock does not open while the residents flee a fire
+situation: OS.Fire
+actsOn:
+  - LockFirmware
+  - BoltMotor
+rating:
+  Controllability: C3
+consequences:
+  - DS.Residents.Trapped

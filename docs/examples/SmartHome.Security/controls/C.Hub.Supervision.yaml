@@ -1,0 +1,11 @@
+kind: Control
+name: C.Hub.Supervision
+title: The hub sounds the alarm when a sensor stays silent for 60 seconds
+description: |
+  Jamming then triggers the alarm instead of suppressing it; to stay unnoticed the attacker has to jam only between the sensor's events, which needs to know its timing.
+feasibility:
+  ET: Week
+  SE: Expert
+  KoIC: Restricted
+  WoO: Difficult
+  Eq: Specialized

@@ -1,0 +1,4 @@
+kind: Component
+name: Phone
+title: Phone of the user
+type: Hardware

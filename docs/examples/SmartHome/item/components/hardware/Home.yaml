@@ -1,0 +1,9 @@
+kind: Component
+name: Home
+title: Devices installed in the household's home
+type: Hardware
+parts:
+  - SmartLock
+  - HomeHub
+  - DoorSensor
+  - WindowSensor

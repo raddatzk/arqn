@@ -1,0 +1,7 @@
+kind: Risk
+name: R.Message.Forged
+scenario: TS.Message.Forged
+treatment:
+  decision: Retain
+  rationale: |-
+    Without the gateway's private key a device does not accept the connection, see [[C.Device.MutualTLS]].

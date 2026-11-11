@@ -1,0 +1,10 @@
+kind: AttackStep
+name: AS.BLE.Replay
+title: Replay a recorded unlock command
+threatClass: Spoofing
+actsOn:
+  - BLE
+refinedBy:
+  and:
+    - AS.BLE.Sniff
+    - AS.BLE.Proximity

@@ -1,0 +1,32 @@
+kind: Component
+name: Launch
+title: Launch of the smart home products
+type: WorkPackage
+parts:
+  - name: WP.Firmware
+    title: Firmware of the lock and the sensors
+    type: WorkPackage
+    parts:
+      - name: D.LockFirmware
+        title: Released lock firmware
+        type: Deliverable
+      - name: D.OneTimePin
+        title: Pairing with a one-time PIN
+        type: Deliverable
+  - name: WP.Hub
+    title: Home hub and its software
+    type: WorkPackage
+    parts:
+      - name: D.HubRelease
+        title: Released hub image
+        type: Deliverable
+  - name: WP.Certification
+    title: Security certification of the lock
+    type: WorkPackage
+    parts:
+      - name: D.CertificationReport
+        title: Report of the certification body
+        type: Deliverable
+  - name: MS.Release
+    title: Market release
+    type: Milestone

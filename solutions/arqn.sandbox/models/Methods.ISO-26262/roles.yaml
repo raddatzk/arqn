@@ -1,0 +1,7 @@
+kind: Roles
+roles:
+  - name: SafetyManager
+    title: Functional Safety Manager
+    requiredForClosing: true
+  - name: SafetyAssessor
+    title: Functional Safety Assessor

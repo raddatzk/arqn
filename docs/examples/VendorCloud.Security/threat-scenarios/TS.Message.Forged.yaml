@@ -1,0 +1,9 @@
+kind: ThreatScenario
+name: TS.Message.Forged
+title: Attacker sends a device a message in the name of the cloud
+threatClass: Spoofing
+actsOn:
+  - DeviceMessage
+consequences:
+  - DS.Device.Misled
+threatenedBy: AS.Message.Forge

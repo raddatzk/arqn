@@ -1,0 +1,8 @@
+kind: Control
+name: C.BLE.RateLimit
+title: Lock blocks BLE pairing for 5 minutes after 3 failed attempts
+description: |
+  The block survives a restart of the lock. Trying all 10⁶ PINs at 3 per 5 minutes takes about three years, half of them on average still more than half a year, so `ET` is rated above the class's recommendation.
+controlClass: CC.RateLimit
+feasibility:
+  ET: MoreThanHalfYear

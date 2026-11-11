@@ -1,0 +1,5 @@
+kind: Component
+name: MobileApp
+title: App of the household to unlock the door, arm the alarm and edit rules
+runsOn: Phone
+type: Software

@@ -1,0 +1,21 @@
+kind: Report
+name: RP.Operations
+title: Smart home — operations
+description: |
+  What can happen in operation without an attacker, and what the service does about it.
+content:
+  - kind: ContentsBlock
+  - kind: TextBlock
+    text: |
+      # Scope
+
+      The same architecture as the security analysis: the [[LockService]] and the [[HubService]] run on the vendor's cluster, the [[HomeHub]] reaches the cloud over the household's [[Internet]] connection.
+  - kind: DiagramBlock
+    diagram: SD.Home.Software
+  - kind: TableBlock
+    of: RiskEvents
+  - kind: TableBlock
+    of: Controls
+  - kind: TableBlock
+    of: Risks
+  - kind: RiskChartBlock

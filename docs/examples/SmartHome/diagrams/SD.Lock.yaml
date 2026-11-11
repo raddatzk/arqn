@@ -1,0 +1,4 @@
+kind: SystemDiagram
+name: SD.Lock
+title: The smart lock and the phone
+root: SmartLock

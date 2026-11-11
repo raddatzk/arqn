@@ -1,0 +1,7 @@
+kind: Risk
+name: R.HubService.Image.Tampered
+scenario: TS.HubService.Image.Tampered
+treatment:
+  decision: Retain
+  rationale: |-
+    The platform runs only signed images, see [[C.Image.Signing]].

@@ -1,0 +1,7 @@
+kind: Risk
+name: R.Lock.Force
+scenario: TS.Lock.Force
+treatment:
+  decision: Retain
+  rationale: |-
+    Physical force is outside the item boundary, see [[Cl.Physical.Force]].

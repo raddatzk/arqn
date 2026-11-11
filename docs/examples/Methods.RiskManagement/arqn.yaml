@@ -1,0 +1,7 @@
+model: Methods.RiskManagement
+id: 97afa856-349f-40ab-a3b5-f5f8c8565a63
+languages:
+  - arqn.core
+imports:
+  - Catalogs.CommonRiskScale
+  - Catalogs.TreatmentOptions

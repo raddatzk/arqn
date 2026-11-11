@@ -1,0 +1,11 @@
+kind: Consequence
+name: DS.Unlock.Unauthorized
+title: Unauthorized person opens the door
+concerns:
+  - property: I
+    asset: UnlockCommand
+impact:
+  S: S.Moderate
+  F: F.Major
+  O: O.Negligible
+  P: P.Moderate

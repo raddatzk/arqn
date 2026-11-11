@@ -1,0 +1,22 @@
+kind: LikelihoodScale
+levels:
+  - name: L.AlmostCertain
+    title: Almost certain — expected to happen; several times a month
+    minScore: 0
+    value: 5
+  - name: L.Likely
+    title: Likely — will probably happen; several times a year
+    minScore: 1
+    value: 4
+  - name: L.Possible
+    title: Possible — might happen; about once a year
+    minScore: 2
+    value: 3
+  - name: L.Unlikely
+    title: Unlikely — could happen, but not expected; once in several years
+    minScore: 3
+    value: 2
+  - name: L.Rare
+    title: Rare — only in exceptional circumstances; not during the product's life
+    minScore: 4
+    value: 1

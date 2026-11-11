@@ -1,0 +1,7 @@
+kind: Risk
+name: R.OneTimePin.Late
+scenario: RE.OneTimePin.Late
+treatment:
+  decision: Reduce
+  rationale: |-
+    The one-time PIN is planned first in the next iteration of the lock firmware.

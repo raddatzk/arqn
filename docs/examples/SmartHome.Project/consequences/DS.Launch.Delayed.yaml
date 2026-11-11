@@ -1,0 +1,6 @@
+kind: Consequence
+name: DS.Launch.Delayed
+title: The smart home launch slips
+impact:
+  Cost: Cost.Moderate
+  Schedule: Schedule.Major

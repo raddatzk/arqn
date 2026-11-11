@@ -1,0 +1,7 @@
+kind: Risk
+name: R.AutomationRule.Request.Forged
+scenario: TS.AutomationRule.Request.Forged
+treatment:
+  decision: Retain
+  rationale: |-
+    The platform's ingress requires a client certificate, see [[C.Ingress.ClientCertificates]].

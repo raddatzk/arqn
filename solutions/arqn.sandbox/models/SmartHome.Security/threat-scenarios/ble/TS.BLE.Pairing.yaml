@@ -1,0 +1,14 @@
+kind: ThreatScenario
+name: TS.BLE.Pairing
+title: Attacker pairs an own phone with the lock
+description: |
+  A paired phone holds a [[DeviceKey]] and answers [[C.BLE.ChallengeResponse]] like the owner's app, so it opens the door.
+threatClass: Spoofing
+actsOn:
+  - DeviceKey
+consequences:
+  - DS.Unlock.Unauthorized
+threatenedBy:
+  or:
+    - AS.BLE.PinGuess
+    - AS.BLE.PinObserve

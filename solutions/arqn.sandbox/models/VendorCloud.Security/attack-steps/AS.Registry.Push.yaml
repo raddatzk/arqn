@@ -1,0 +1,13 @@
+kind: AttackStep
+name: AS.Registry.Push
+title: Push an image with stolen pipeline credentials
+threatClass: Tampering
+actsOn:
+  - Registry
+feasibility:
+  ET: Week
+  SE: Proficient
+  KoIC: Restricted
+  WoO: Moderate
+  Eq: Standard
+mitigatedBy: C.Image.Signing

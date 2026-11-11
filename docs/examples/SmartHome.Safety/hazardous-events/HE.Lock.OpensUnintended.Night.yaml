@@ -1,0 +1,10 @@
+kind: HazardousEvent
+name: HE.Lock.OpensUnintended.Night
+title: The lock opens by itself while the residents sleep
+situation: OS.Night
+actsOn:
+  - LockFirmware
+rating:
+  Controllability: C3
+consequences:
+  - DS.Intruder.Inside

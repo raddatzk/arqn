@@ -1,0 +1,5 @@
+kind: Claim
+name: Cl.Physical.Force
+title: Opening the door by physical force is outside the item boundary and is retained; the door hardware is rated against forced entry separately
+risks:
+  - R.Lock.Force

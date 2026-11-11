@@ -1,0 +1,9 @@
+kind: Channel
+name: Backend
+title: Connections between the services on the cluster
+dataFlows:
+  - name: Backend.Update.Gateway
+    source: UpdateServer
+    target: DeviceGateway
+    transfers:
+      - UpdatePackage

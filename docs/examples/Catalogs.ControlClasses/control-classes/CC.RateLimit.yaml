@@ -1,0 +1,13 @@
+kind: ControlClass
+name: CC.RateLimit
+title: Blocking after repeated failed attempts
+description: |
+  After a few failed attempts, further attempts are refused for a while.
+
+  The rating is the recommended effort to still find the secret by trying.
+feasibility:
+  ET: Month
+  SE: Proficient
+  KoIC: Public
+  WoO: Easy
+  Eq: Standard

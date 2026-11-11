@@ -1,0 +1,9 @@
+kind: ThreatScenario
+name: TS.BLE.Replay
+title: Attacker replays a recorded unlock command
+threatClass: Spoofing
+actsOn:
+  - UnlockCommand
+consequences:
+  - DS.Unlock.Unauthorized
+threatenedBy: AS.BLE.Replay

@@ -1,0 +1,7 @@
+kind: Risk
+name: R.Cyber.Major
+scenario: RE.Cyber.Major
+treatment:
+  decision: Retain
+  rationale: |-
+    Each bundled risk is treated in the smart home analysis; the remaining exposure is accepted by the sponsor.

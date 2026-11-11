@@ -1,0 +1,12 @@
+kind: Control
+name: C.BLE.OneTimePin
+title: Each pairing uses a new PIN, shown only in the owner's app
+description: |
+  A PIN that was watched is useless for the next pairing. To use it, the attacker has to pair within the 60 seconds the owner's pairing is open and before the owner's phone does.
+status: Planned
+feasibility:
+  ET: Month
+  SE: Expert
+  KoIC: Restricted
+  WoO: Difficult
+  Eq: Specialized

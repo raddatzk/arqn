@@ -1,0 +1,13 @@
+model: SmartHome.Project
+id: 5d6af42e-1bc0-4848-bff8-8f85b6e03e72
+methodology: Methods.RiskManagement
+architecture: SmartHome.Delivery
+languages:
+  - arqn.core
+imports:
+  - SmartHome.Security
+  - SmartHome.Operations
+  - SmartHome.Safety
+iteration:
+  name: P1
+  title: Risks at project start

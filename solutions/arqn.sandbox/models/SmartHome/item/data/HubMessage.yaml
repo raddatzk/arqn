@@ -1,0 +1,4 @@
+kind: Data
+name: HubMessage
+title: Message between the hub and the device gateway
+instanceOf: DeviceMessage

@@ -1,0 +1,87 @@
+kind: LikelihoodFactor
+name: ET
+title: Elapsed time
+levels:
+  - name: Day
+    title: ≤ 1 day
+    value: 0
+  - name: Week
+    title: ≤ 1 week
+    value: 1
+  - name: Month
+    title: ≤ 1 month
+    value: 4
+  - name: HalfYear
+    title: ≤ 6 months
+    value: 17
+  - name: MoreThanHalfYear
+    title: "> 6 months"
+    value: 19
+---
+kind: LikelihoodFactor
+name: SE
+title: Specialist expertise
+levels:
+  - name: Layman
+    title: Layman
+    value: 0
+  - name: Proficient
+    title: Proficient
+    value: 3
+  - name: Expert
+    title: Expert
+    value: 6
+  - name: MultipleExperts
+    title: Multiple experts
+    value: 8
+---
+kind: LikelihoodFactor
+name: KoIC
+title: Knowledge of the item or component
+levels:
+  - name: Public
+    title: Public information
+    value: 0
+  - name: Restricted
+    title: Restricted information
+    value: 3
+  - name: Confidential
+    title: Confidential information
+    value: 7
+  - name: StrictlyConfidential
+    title: Strictly confidential information
+    value: 11
+---
+kind: LikelihoodFactor
+name: WoO
+title: Window of opportunity
+levels:
+  - name: Unlimited
+    title: Unlimited
+    value: 0
+  - name: Easy
+    title: Easy
+    value: 1
+  - name: Moderate
+    title: Moderate
+    value: 4
+  - name: Difficult
+    title: Difficult
+    value: 10
+---
+kind: LikelihoodFactor
+name: Eq
+title: Equipment
+levels:
+  - name: Standard
+    title: Standard
+    value: 0
+  - name: Specialized
+    title: Specialized
+    value: 4
+  - name: Bespoke
+    title: Bespoke
+    value: 7
+  - name: MultipleBespoke
+    title: Multiple bespoke
+    value: 9

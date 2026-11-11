@@ -1,0 +1,17 @@
+kind: RiskLevels
+levels:
+  - name: ASIL.QM
+    title: QM
+    common: CR.VeryLow
+  - name: ASIL.A
+    title: ASIL A
+    common: CR.Low
+  - name: ASIL.B
+    title: ASIL B
+    common: CR.Medium
+  - name: ASIL.C
+    title: ASIL C
+    common: CR.High
+  - name: ASIL.D
+    title: ASIL D
+    common: CR.Critical

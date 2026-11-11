@@ -1,0 +1,6 @@
+kind: Claim
+name: Cl.Traffic.Protected
+title: Recorded Bluetooth and Zigbee traffic is retained; it is bound to a fresh challenge or encrypted, so using it needs a device key extracted first
+risks:
+  - R.BLE.Replay
+  - R.Routine.Observed

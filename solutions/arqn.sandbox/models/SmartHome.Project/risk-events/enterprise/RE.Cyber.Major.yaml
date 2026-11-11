@@ -1,0 +1,11 @@
+kind: RiskEvent
+name: RE.Cyber.Major
+title: Severe cyber attack on the vendor's smart home products
+description: |
+  Bundles every risk of the smart home analysis at level Medium or above on the common scale; the list in the editor follows the analysis.
+likelihood: L.Unlikely
+consequences:
+  - DS.Reputation.Lost
+bundles:
+  - atLeast: CR.Medium
+    from: SmartHome.Security

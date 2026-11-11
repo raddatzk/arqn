@@ -1,0 +1,7 @@
+kind: Risk
+name: R.HubRadio.Radio.Jam
+scenario: TS.HubRadio.Radio.Jam
+treatment:
+  decision: Retain
+  rationale: |-
+    When the hub's radio is jammed, every sensor falls silent and [[C.Hub.Supervision]] sounds the alarm.

@@ -1,0 +1,9 @@
+kind: ThreatScenario
+name: TS.Tenant.Takeover
+title: Attacker takes over an administrator account of the tenant
+threatClass: Spoofing
+actsOn:
+  - CloudTenant
+consequences:
+  - DS.Tenant.Lost
+threatenedBy: AS.Admin.Phish

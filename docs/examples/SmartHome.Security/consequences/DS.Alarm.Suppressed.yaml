@@ -1,0 +1,13 @@
+kind: Consequence
+name: DS.Alarm.Suppressed
+title: The alarm stays silent although a door or window was opened
+concerns:
+  - property: I
+    asset: SensorEvent
+  - property: A
+    asset: SensorEvent
+impact:
+  S: S.Moderate
+  F: F.Major
+  O: O.Negligible
+  P: P.Moderate

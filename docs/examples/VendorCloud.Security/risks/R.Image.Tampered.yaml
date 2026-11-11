@@ -1,0 +1,7 @@
+kind: Risk
+name: R.Image.Tampered
+scenario: TS.Image.Tampered
+treatment:
+  decision: Retain
+  rationale: |-
+    Stolen pipeline credentials are not enough: [[C.Image.Signing]] also needs the release key.

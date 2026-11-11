@@ -1,0 +1,13 @@
+kind: AttackStep
+name: AS.Message.Forge
+title: Answer a device in place of the gateway
+threatClass: Spoofing
+actsOn:
+  - DeviceMessage
+feasibility:
+  ET: Week
+  SE: Expert
+  KoIC: Restricted
+  WoO: Moderate
+  Eq: Standard
+mitigatedBy: C.Device.MutualTLS

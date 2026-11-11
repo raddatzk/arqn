@@ -1,0 +1,4 @@
+kind: Component
+name: SensorFirmware
+title: Firmware of the vendor's contact sensors
+type: Software

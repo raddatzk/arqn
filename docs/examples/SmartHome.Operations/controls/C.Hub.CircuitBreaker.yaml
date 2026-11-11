@@ -1,0 +1,8 @@
+kind: Control
+name: C.Hub.CircuitBreaker
+title: The hub stops calling the cloud while it is unreachable and runs its rules locally
+description: |
+  After three failed calls the hub stops trying for a minute instead of blocking the rule engine on time-outs. Rules that need nothing from the cloud keep running.
+limitsImpact:
+  DS.Automation.Stopped:
+    Availability: Availability.Minor

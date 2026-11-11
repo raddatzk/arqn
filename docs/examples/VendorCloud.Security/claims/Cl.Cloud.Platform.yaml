@@ -1,0 +1,9 @@
+kind: Claim
+name: Cl.Cloud.Platform
+title: The cloud's residual risks are retained; each attack also needs a key, a certificate or a hardware token the platform keeps out of reach
+risks:
+  - R.Message.Forged
+  - R.Image.Tampered
+  - R.Request.Forged
+  - R.Update.Malicious
+  - R.Tenant.Takeover

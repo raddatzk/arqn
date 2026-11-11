@@ -1,0 +1,7 @@
+kind: Risk
+name: R.Supplier.ChipLate
+scenario: RE.Supplier.ChipLate
+treatment:
+  decision: Share
+  rationale: |-
+    The supply contract has a late-delivery penalty and a second source.

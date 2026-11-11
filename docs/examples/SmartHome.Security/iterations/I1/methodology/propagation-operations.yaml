@@ -1,0 +1,8 @@
+kind: PropagationOperations
+operations:
+  - name: and
+    title: All sub-steps are needed
+    combine: AllOf
+  - name: or
+    title: Any of the sub-steps suffices
+    combine: AnyOf

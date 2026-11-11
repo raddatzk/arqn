@@ -1,0 +1,11 @@
+kind: Consequence
+name: DS.Tenant.Lost
+title: The vendor loses control over its cloud services
+concerns:
+  - property: I
+    asset: CloudTenant
+impact:
+  S: S.Negligible
+  F: F.Major
+  O: O.Major
+  P: P.Moderate

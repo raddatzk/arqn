@@ -1,0 +1,6 @@
+kind: Control
+name: C.LockService.Autoscaling
+title: The lock service scales out with the load on the cluster
+status: Planned
+limitsLikelihood:
+  OE.LockService.EveningPeak: L.Unlikely

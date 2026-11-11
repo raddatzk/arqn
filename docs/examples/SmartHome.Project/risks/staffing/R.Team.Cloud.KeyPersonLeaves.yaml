@@ -1,0 +1,7 @@
+kind: Risk
+name: R.Team.Cloud.KeyPersonLeaves
+scenario: RE.Team.Cloud.KeyPersonLeaves
+treatment:
+  decision: Retain
+  rationale: |-
+    The cloud services are documented and two engineers know each of them.

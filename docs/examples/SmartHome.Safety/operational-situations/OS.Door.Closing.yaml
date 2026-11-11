@@ -1,0 +1,5 @@
+kind: OperationalSituation
+name: OS.Door.Closing
+title: Someone holds the door edge while the lock closes
+rating:
+  Exposure: E3

@@ -1,0 +1,11 @@
+kind: Consequence
+name: DS.Hub.Takeover
+title: An attacker controls the devices of the household
+concerns:
+  - property: I
+    asset: HubFirmware
+impact:
+  S: S.Moderate
+  F: F.Major
+  O: O.Moderate
+  P: P.Major

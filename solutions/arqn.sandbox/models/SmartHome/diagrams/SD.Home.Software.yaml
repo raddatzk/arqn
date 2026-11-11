@@ -1,0 +1,5 @@
+kind: SystemDiagram
+name: SD.Home.Software
+title: Software in the home and its counterparts
+root: Home
+view: Application

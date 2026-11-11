@@ -1,0 +1,11 @@
+kind: Control
+name: C.Lock.PairingButton
+title: Lock accepts pairing only after its button inside the door was pressed
+description: |
+  Outside pairing mode the lock ignores pairing requests. To pair, an attacker has to get inside or make the owner press the button, e.g. with a faked service call.
+feasibility:
+  ET: Week
+  SE: Proficient
+  KoIC: Restricted
+  WoO: Difficult
+  Eq: Standard

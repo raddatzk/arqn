@@ -1,0 +1,22 @@
+kind: RiskMatrix
+rows:
+  Impact.Negligible:
+    High: RV.1
+    Medium: RV.1
+    Low: RV.1
+    VeryLow: RV.1
+  Impact.Moderate:
+    High: RV.3
+    Medium: RV.2
+    Low: RV.2
+    VeryLow: RV.1
+  Impact.Major:
+    High: RV.4
+    Medium: RV.3
+    Low: RV.2
+    VeryLow: RV.1
+  Impact.Severe:
+    High: RV.5
+    Medium: RV.4
+    Low: RV.3
+    VeryLow: RV.2

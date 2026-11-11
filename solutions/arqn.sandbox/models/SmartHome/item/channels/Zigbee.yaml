@@ -1,0 +1,18 @@
+kind: Channel
+name: Zigbee
+title: Zigbee radio between the sensors and the hub
+dataFlows:
+  - name: Zigbee.Door.Hub
+    source: DoorSensorFirmware
+    target: RuleEngine
+    transfers:
+      - SensorEvent
+    functions:
+      - F.Alarm
+  - name: Zigbee.Window.Hub
+    source: WindowSensorFirmware
+    target: RuleEngine
+    transfers:
+      - SensorEvent
+    functions:
+      - F.Alarm

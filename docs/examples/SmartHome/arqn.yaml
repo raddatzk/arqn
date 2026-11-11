@@ -1,0 +1,7 @@
+model: SmartHome
+id: 8d013277-171e-4704-9fd0-eb3b7749766d
+languages:
+  - arqn.core
+imports:
+  - Catalogs.ComponentTypes
+  - VendorCloud

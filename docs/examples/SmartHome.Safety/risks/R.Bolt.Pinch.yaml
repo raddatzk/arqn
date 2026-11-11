@@ -1,0 +1,5 @@
+kind: Risk
+name: R.Bolt.Pinch
+description: |
+  QM: the motor's force limit is part of the ordinary design and test process.
+scenario: HE.Bolt.Pinch

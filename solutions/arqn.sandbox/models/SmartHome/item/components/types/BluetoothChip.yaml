@@ -1,0 +1,4 @@
+kind: Component
+name: BluetoothChip
+title: Bluetooth chip the vendor builds into its devices
+type: Hardware

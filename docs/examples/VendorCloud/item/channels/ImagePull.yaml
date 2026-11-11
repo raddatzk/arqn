@@ -1,0 +1,9 @@
+kind: Channel
+name: ImagePull
+title: The cluster pulls images from the registry
+dataFlows:
+  - name: ImagePull.Registry.Cluster
+    source: Registry
+    target: Cluster
+    transfers:
+      - ContainerImage

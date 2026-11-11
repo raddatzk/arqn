@@ -1,0 +1,16 @@
+kind: AttackStep
+name: AS.BLE.PinGuess
+title: Guess the six-digit pairing PIN
+threatClass: Spoofing
+actsOn:
+  - BLE
+feasibility:
+  ET: Day
+  SE: Layman
+  KoIC: Public
+  WoO: Easy
+  Eq: Standard
+mitigatedBy:
+  and:
+    - C.BLE.RateLimit
+    - C.Lock.PairingButton

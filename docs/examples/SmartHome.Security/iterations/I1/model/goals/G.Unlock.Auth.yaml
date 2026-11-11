@@ -1,0 +1,5 @@
+kind: Goal
+name: G.Unlock.Auth
+title: Only authorized users shall be able to open the lock
+risks:
+  - R.BLE.Replay

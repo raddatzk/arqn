@@ -1,0 +1,7 @@
+kind: Risk
+name: R.Routine.Observed
+scenario: TS.Routine.Observed
+treatment:
+  decision: Retain
+  rationale: |-
+    Recorded frames are encrypted with the sensor's link key, see [[C.Zigbee.LinkKey]].

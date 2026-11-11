@@ -1,0 +1,10 @@
+model: SmartHome.Safety
+id: 300f549c-1a41-4aba-acfe-58e92d0f72e1
+methodology: Methods.ISO-26262
+architecture: SmartHome
+languages:
+  - arqn.core
+  - arqn.iso26262
+iteration:
+  name: S1
+  title: Hazard analysis in the concept phase

@@ -1,0 +1,7 @@
+kind: Risk
+name: R.Staff.Shortage
+scenario: RE.Staff.Shortage
+treatment:
+  decision: Reduce
+  rationale: |-
+    Raised to the sponsor: two more developers are needed until the release.

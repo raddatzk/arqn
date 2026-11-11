@@ -1,0 +1,10 @@
+kind: RiskEvent
+name: RE.KeyPersonLeaves
+title: A key person leaves a development team
+description: |
+  A template for every development team: the assistant proposes it for each instance of [[DevelopmentTeam]].
+likelihood: L.Possible
+actsOn:
+  - DevelopmentTeam
+consequences:
+  - DS.Launch.Delayed

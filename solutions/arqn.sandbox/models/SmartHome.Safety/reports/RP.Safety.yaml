@@ -1,0 +1,21 @@
+kind: Report
+name: RP.Safety
+title: Smart lock — hazard analysis and risk assessment
+description: |
+  Hazardous events of the smart lock, rated with severity, exposure and controllability, and the safety goals that follow.
+content:
+  - kind: ContentsBlock
+  - kind: TextBlock
+    text: |
+      # Scope
+
+      The same architecture as the security analysis. ISO 26262 is written for road vehicles; this example applies its hazard analysis to the [[SmartLock]] only to show how the rating works.
+  - kind: DiagramBlock
+    diagram: SD.Lock
+  - kind: TableBlock
+    of: HazardousEvents
+  - kind: TableBlock
+    of: Risks
+  - kind: TableBlock
+    of: Goals
+  - kind: RiskChartBlock

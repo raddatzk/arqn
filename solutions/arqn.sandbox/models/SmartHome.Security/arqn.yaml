@@ -1,0 +1,14 @@
+model: SmartHome.Security
+id: f52a0b91-6ffc-4e96-9ee0-e5caed4b5027
+methodology: Methods.ISO-SAE-21434
+architecture: SmartHome
+languages:
+  - arqn.core
+  - arqn.iso21434
+imports:
+  - Catalogs.STRIDE
+  - Catalogs.ControlClasses
+  - VendorCloud.Security
+iteration:
+  name: I2
+  title: Authenticated unlock commands; hub and sensors added

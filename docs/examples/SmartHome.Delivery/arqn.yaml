@@ -1,0 +1,6 @@
+model: SmartHome.Delivery
+id: eb7b9c5d-f9ff-4816-b93a-f0088447e73d
+languages:
+  - arqn.core
+imports:
+  - Catalogs.ProjectStructure

@@ -1,0 +1,16 @@
+kind: LikelihoodScale
+factors:
+  - ET
+  - SE
+  - KoIC
+  - WoO
+  - Eq
+levels:
+  - name: High
+    minScore: 0
+  - name: Medium
+    minScore: 14
+  - name: Low
+    minScore: 20
+  - name: VeryLow
+    minScore: 25

@@ -1,0 +1,10 @@
+kind: ThreatScenario
+name: TS.HubRadio.Radio.Jam
+title: Attacker jams the radio of a device so its events do not arrive — HubRadio
+description: |
+  Applies [[TS.Radio.Jam]] to [[HubRadio]]: HubRadio is an instance of RadioChip; TS.Radio.Jam acts on RadioChip.
+basedOn: TS.Radio.Jam
+actsOn:
+  - HubRadio
+consequences:
+  - DS.Alarm.Suppressed

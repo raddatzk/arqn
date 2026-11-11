@@ -1,0 +1,6 @@
+kind: Control
+name: C.Firmware.SecondEngineer
+title: A second engineer pairs on the lock firmware's security code
+status: Planned
+limitsLikelihood:
+  RE.Staff.KeyPersonLeaves: L.Unlikely

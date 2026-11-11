@@ -1,0 +1,13 @@
+kind: AttackStep
+name: AS.Request.Forge
+title: Send a request with a stolen client token
+threatClass: Spoofing
+actsOn:
+  - HTTPRequest
+feasibility:
+  ET: Day
+  SE: Proficient
+  KoIC: Public
+  WoO: Easy
+  Eq: Standard
+mitigatedBy: C.Ingress.ClientCertificates

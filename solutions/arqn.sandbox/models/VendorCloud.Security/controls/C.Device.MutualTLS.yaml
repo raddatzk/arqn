@@ -1,0 +1,9 @@
+kind: Control
+name: C.Device.MutualTLS
+title: Device and gateway authenticate each other with certificates
+feasibility:
+  ET: HalfYear
+  SE: Expert
+  KoIC: Confidential
+  WoO: Difficult
+  Eq: Specialized

@@ -1,0 +1,10 @@
+kind: Component
+name: DoorSensor
+title: Contact sensor at the front door
+type: Hardware
+parts:
+  - name: DoorRadio
+    title: Zigbee radio of the door sensor
+    instanceOf: RadioChip
+  - name: DoorBattery
+    title: Coin cell of the door sensor

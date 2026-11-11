@@ -1,0 +1,9 @@
+kind: ThreatScenario
+name: TS.Sensor.Spoof
+title: Attacker sends fake "closed" events while a door is open
+threatClass: Spoofing
+actsOn:
+  - SensorEvent
+consequences:
+  - DS.Alarm.Suppressed
+threatenedBy: AS.Zigbee.Inject

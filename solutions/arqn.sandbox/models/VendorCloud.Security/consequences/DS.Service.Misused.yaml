@@ -1,0 +1,11 @@
+kind: Consequence
+name: DS.Service.Misused
+title: A service acts on a request no client sent
+concerns:
+  - property: I
+    asset: HTTPRequest
+impact:
+  S: S.Negligible
+  F: F.Moderate
+  O: O.Moderate
+  P: P.Negligible

@@ -1,0 +1,5 @@
+kind: Consequence
+name: DS.Finger.Pinched
+title: A finger is pinched by the moving bolt
+impact:
+  Severity: Severity.S1

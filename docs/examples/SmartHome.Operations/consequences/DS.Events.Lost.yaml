@@ -1,0 +1,5 @@
+kind: Consequence
+name: DS.Events.Lost
+title: Sensor events of the outage are lost
+impact:
+  DataLoss: DataLoss.Moderate

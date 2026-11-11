@@ -1,0 +1,3 @@
+kind: Risk
+name: R.Lock.OpensUnintended.Night
+scenario: HE.Lock.OpensUnintended.Night

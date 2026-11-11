@@ -1,0 +1,11 @@
+kind: Consequence
+name: DS.Device.Misled
+title: A device acts on a message the cloud did not send
+concerns:
+  - property: I
+    asset: DeviceMessage
+impact:
+  S: S.Negligible
+  F: F.Moderate
+  O: O.Moderate
+  P: P.Moderate

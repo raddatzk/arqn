@@ -1,0 +1,4 @@
+kind: Component
+name: Team.Firmware
+title: Firmware team
+instanceOf: DevelopmentTeam

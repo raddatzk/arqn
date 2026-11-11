@@ -1,0 +1,3 @@
+kind: Data
+name: DeviceMessage
+title: Message between a device and the cloud

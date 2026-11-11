@@ -1,0 +1,101 @@
+kind: ImpactClass
+name: Cost
+title: Cost
+levels:
+  - name: Cost.Minor
+    title: Less than 2 % of the budget
+    rating: I.Minor
+  - name: Cost.Moderate
+    title: 2–10 % of the budget
+    rating: I.Moderate
+  - name: Cost.Major
+    title: 10–25 % of the budget
+    rating: I.Major
+  - name: Cost.Severe
+    title: More than 25 % of the budget
+    rating: I.Severe
+---
+kind: ImpactClass
+name: Schedule
+title: Schedule
+levels:
+  - name: Schedule.Minor
+    title: Less than two weeks
+    rating: I.Minor
+  - name: Schedule.Moderate
+    title: Up to a month
+    rating: I.Moderate
+  - name: Schedule.Major
+    title: Up to a quarter
+    rating: I.Major
+  - name: Schedule.Severe
+    title: More than a quarter, or a missed launch window
+    rating: I.Severe
+---
+kind: ImpactClass
+name: Quality
+title: Quality
+levels:
+  - name: Quality.Minor
+    title: Cosmetic defects
+    rating: I.Minor
+  - name: Quality.Moderate
+    title: Defects customers notice
+    rating: I.Moderate
+  - name: Quality.Major
+    title: A product requirement or certification is not met
+    rating: I.Major
+  - name: Quality.Severe
+    title: The product cannot be released
+    rating: I.Severe
+---
+kind: ImpactClass
+name: Availability
+title: Availability of a product function or service
+levels:
+  - name: Availability.Minor
+    title: A secondary function is unavailable for some users, briefly
+    rating: I.Minor
+  - name: Availability.Moderate
+    title: A secondary function is unavailable for many users, or for hours
+    rating: I.Moderate
+  - name: Availability.Major
+    title: A core function is unavailable for many users for hours
+    rating: I.Major
+  - name: Availability.Severe
+    title: A core function is unavailable for all users for a day or more
+    rating: I.Severe
+---
+kind: ImpactClass
+name: Performance
+title: Response times
+levels:
+  - name: Performance.Minor
+    title: Noticeably slower
+    rating: I.Minor
+  - name: Performance.Moderate
+    title: Commands take several seconds
+    rating: I.Moderate
+  - name: Performance.Major
+    title: Commands time out for many users
+    rating: I.Major
+  - name: Performance.Severe
+    title: Unusable for most users
+    rating: I.Severe
+---
+kind: ImpactClass
+name: DataLoss
+title: Loss of data
+levels:
+  - name: DataLoss.Minor
+    title: Single events lost
+    rating: I.Minor
+  - name: DataLoss.Moderate
+    title: Events of hours lost for some users
+    rating: I.Moderate
+  - name: DataLoss.Major
+    title: Settings or rules lost for some users
+    rating: I.Major
+  - name: DataLoss.Severe
+    title: Settings or rules lost for many users
+    rating: I.Severe

@@ -1,0 +1,16 @@
+kind: Report
+name: RP.ProjectRisks
+title: Smart home project — risk register
+description: |
+  The project's own risks and the risks of the security, operations and safety analyses it builds on, on one level scale.
+content:
+  - kind: ContentsBlock
+  - kind: TableBlock
+    of: Register
+  - kind: TableBlock
+    of: Risks
+  - kind: RiskChartBlock
+  - kind: DiagramBlock
+    diagram: SD.Delivery
+  - kind: TableBlock
+    of: RiskEvents

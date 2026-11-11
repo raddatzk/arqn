@@ -1,0 +1,12 @@
+kind: ComponentTypes
+types:
+  - name: WorkPackage
+    title: A package of work with an owner, broken down into smaller ones and deliverables
+  - name: Deliverable
+    title: Something the project hands over, such as a release, a feature or a report
+  - name: Milestone
+    title: A point in time the project commits to, such as the market release
+  - name: Team
+    title: People who do the work
+  - name: Supplier
+    title: An outside party that delivers parts or services to the project

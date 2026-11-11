@@ -1,0 +1,11 @@
+kind: Consequence
+name: DS.Fleet.Compromised
+title: Devices of many customers run code the vendor did not release
+concerns:
+  - property: I
+    asset: UpdatePackage
+impact:
+  S: S.Moderate
+  F: F.Severe
+  O: O.Major
+  P: P.Major

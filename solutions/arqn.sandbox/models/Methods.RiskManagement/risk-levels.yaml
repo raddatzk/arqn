@@ -1,0 +1,11 @@
+kind: RiskLevels
+levels:
+  - name: RL.Low
+    title: Low
+    common: CR.Low
+  - name: RL.Medium
+    title: Medium
+    common: CR.Medium
+  - name: RL.High
+    title: High
+    common: CR.Critical

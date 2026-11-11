@@ -1,0 +1,5 @@
+kind: Data
+name: SensorEvent
+title: A sensor reports that a door or window opened or closed
+functions:
+  - F.Alarm

@@ -1,0 +1,7 @@
+kind: Risk
+name: R.Request.Forged
+scenario: TS.Request.Forged
+treatment:
+  decision: Retain
+  rationale: |-
+    A stolen token is useless without a client certificate, see [[C.Ingress.ClientCertificates]].

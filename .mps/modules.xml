@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="MPSProject">
+    <projectModules>
+      <modulePath path="$PROJECT_DIR$/languages/arqn.core/arqn.core.mpl" folder="languages" />
+      <modulePath path="$PROJECT_DIR$/languages/arqn.iso21434/arqn.iso21434.mpl" folder="languages" />
+      <modulePath path="$PROJECT_DIR$/languages/arqn.iso26262/arqn.iso26262.mpl" folder="languages" />
+      <modulePath path="$PROJECT_DIR$/solutions/arqn.sandbox/arqn.sandbox.msd" folder="sandbox" />
+    </projectModules>
+  </component>
+</project>

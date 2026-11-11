@@ -1,0 +1,20 @@
+kind: IterationResults
+consequences:
+  DS.Unlock.Unauthorized: Impact.Major
+attackSteps:
+  AS.BLE.Sniff:
+    feasibility: High
+    attackPotential: 4
+  AS.BLE.Replay:
+    feasibility: High
+threatScenarios:
+  TS.BLE.Replay: High
+risks:
+  R.BLE.Replay:
+    feasibility: High
+    impact: Impact.Major
+    level: 4
+  R.Lock.Force:
+    feasibility: Medium
+    impact: Impact.Moderate
+    level: 2

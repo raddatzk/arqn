@@ -1,0 +1,16 @@
+kind: AttackStep
+name: AS.BLE.PinObserve
+title: Watch the owner enter the pairing PIN
+threatClass: InformationDisclosure
+actsOn:
+  - DeviceKey
+feasibility:
+  ET: Week
+  SE: Layman
+  KoIC: Public
+  WoO: Moderate
+  Eq: Standard
+mitigatedBy:
+  and:
+    - C.Lock.PairingButton
+    - C.BLE.OneTimePin

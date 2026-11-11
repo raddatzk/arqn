@@ -1,0 +1,13 @@
+kind: RiskFormula
+combine: sum
+bands:
+  - level: ASIL.QM
+    minScore: -1000
+  - level: ASIL.A
+    minScore: 7
+  - level: ASIL.B
+    minScore: 8
+  - level: ASIL.C
+    minScore: 9
+  - level: ASIL.D
+    minScore: 10

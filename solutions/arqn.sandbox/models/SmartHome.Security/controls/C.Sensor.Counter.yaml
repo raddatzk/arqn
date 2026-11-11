@@ -1,0 +1,10 @@
+kind: Control
+name: C.Sensor.Counter
+title: Sensors number their events; the hub drops repeated and stale ones
+status: Planned
+feasibility:
+  ET: HalfYear
+  SE: Expert
+  KoIC: Restricted
+  WoO: Difficult
+  Eq: Specialized

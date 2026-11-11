@@ -1,0 +1,8 @@
+kind: RiskFormula
+bands:
+  - level: RL.Low
+    minScore: 1
+  - level: RL.Medium
+    minScore: 5
+  - level: RL.High
+    minScore: 12

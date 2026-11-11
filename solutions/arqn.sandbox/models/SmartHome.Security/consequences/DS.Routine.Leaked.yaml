@@ -1,0 +1,11 @@
+kind: Consequence
+name: DS.Routine.Leaked
+title: Outsiders learn when nobody is at home
+concerns:
+  - property: C
+    asset: SensorEvent
+impact:
+  S: S.Negligible
+  F: F.Negligible
+  O: O.Negligible
+  P: P.Major

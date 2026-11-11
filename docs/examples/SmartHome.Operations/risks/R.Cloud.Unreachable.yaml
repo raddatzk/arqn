@@ -1,0 +1,7 @@
+kind: Risk
+name: R.Cloud.Unreachable
+scenario: OE.Cloud.Unreachable
+treatment:
+  decision: Reduce
+  rationale: |-
+    The circuit breaker keeps local rules running; the planned event queue keeps the events of an outage.

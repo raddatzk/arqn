@@ -1,0 +1,11 @@
+kind: RiskEvent
+name: RE.Team.Cloud.KeyPersonLeaves
+title: A key person leaves a development team — Team.Cloud
+description: |
+  Applies [[RE.KeyPersonLeaves]] to [[Team.Cloud]]: Team.Cloud is an instance of DevelopmentTeam; RE.KeyPersonLeaves acts on DevelopmentTeam.
+basedOn: RE.KeyPersonLeaves
+actsOn:
+  - Team.Cloud
+likelihood: L.Possible
+consequences:
+  - DS.Launch.Delayed

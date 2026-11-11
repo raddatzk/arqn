@@ -1,0 +1,18 @@
+kind: Component
+name: CloudTenant
+title: The vendor's account at a cloud provider
+type: Platform
+parts:
+  - name: Registry
+    title: Registry the cluster pulls its images from
+    type: Platform
+  - name: Cluster
+    title: Container cluster that runs the vendor's services
+    type: Platform
+    parts:
+      - name: DeviceGateway
+        title: Service that keeps the connection to every device in the field
+        type: Software
+      - name: UpdateServer
+        title: Service that hands out signed firmware updates
+        type: Software

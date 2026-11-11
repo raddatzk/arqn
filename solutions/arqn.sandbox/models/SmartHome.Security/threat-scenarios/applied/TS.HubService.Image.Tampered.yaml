@@ -1,0 +1,12 @@
+kind: ThreatScenario
+name: TS.HubService.Image.Tampered
+title: Attacker gets a manipulated image to run on the cluster — HubService
+description: |
+  Applies [[TS.Image.Tampered]] to [[HubService]]: HubService runs on Cluster; TS.Image.Tampered acts on Cluster.
+
+  A manipulated rule service can push rules that open doors or disarm the alarm.
+basedOn: TS.Image.Tampered
+actsOn:
+  - HubService
+consequences:
+  - DS.Hub.Takeover

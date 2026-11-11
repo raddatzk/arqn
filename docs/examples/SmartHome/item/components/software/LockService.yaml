@@ -1,0 +1,5 @@
+kind: Component
+name: LockService
+title: Vendor service that relays remote unlock commands
+runsOn: Cluster
+type: Software

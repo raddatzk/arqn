@@ -1,0 +1,9 @@
+model: VendorCloud.Security
+id: f4c681f7-c9d4-4a31-9fe7-c520711d7add
+methodology: Methods.ISO-SAE-21434
+architecture: VendorCloud
+languages:
+  - arqn.core
+  - arqn.iso21434
+imports:
+  - Catalogs.STRIDE

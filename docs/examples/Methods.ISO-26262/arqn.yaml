@@ -1,0 +1,7 @@
+model: Methods.ISO-26262
+id: 55b08a5d-76d5-48a9-ad0c-94c80fe56a8a
+readOnly: true
+languages:
+  - arqn.core
+imports:
+  - Catalogs.CommonRiskScale

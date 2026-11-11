@@ -1,0 +1,13 @@
+kind: AttackStep
+name: AS.Update.KeyTheft
+title: Steal the key that signs firmware updates
+threatClass: InformationDisclosure
+actsOn:
+  - UpdateServer
+feasibility:
+  ET: Month
+  SE: Expert
+  KoIC: Confidential
+  WoO: Difficult
+  Eq: Specialized
+mitigatedBy: C.Update.HSM

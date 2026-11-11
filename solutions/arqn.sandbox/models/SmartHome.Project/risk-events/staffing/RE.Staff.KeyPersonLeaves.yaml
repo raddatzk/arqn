@@ -1,0 +1,11 @@
+kind: RiskEvent
+name: RE.Staff.KeyPersonLeaves
+title: The only firmware security engineer leaves the project
+description: |
+  Nobody else knows the pairing and challenge-response code of [[LockFirmware]].
+likelihood: L.Possible
+basedOn: RE.KeyPersonLeaves
+actsOn:
+  - Team.Firmware
+consequences:
+  - DS.Launch.Delayed

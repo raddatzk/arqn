@@ -1,0 +1,16 @@
+kind: AttackStep
+name: AS.Zigbee.Inject
+title: Inject Zigbee frames that look like the sensor's
+threatClass: Spoofing
+actsOn:
+  - Zigbee
+feasibility:
+  ET: Week
+  SE: Expert
+  KoIC: Public
+  WoO: Moderate
+  Eq: Specialized
+mitigatedBy:
+  and:
+    - C.Zigbee.LinkKey
+    - C.Sensor.Counter

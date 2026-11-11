@@ -1,0 +1,11 @@
+kind: CommonTreatmentOptions
+options:
+  - name: Avoid
+    title: Avoid the risk by not starting or stopping what causes it
+  - name: Reduce
+    title: Reduce the likelihood or the impact
+    expectsPlannedControl: true
+  - name: Share
+    title: Share the risk with another party, e.g. by contract or insurance
+  - name: Retain
+    title: Retain the risk by an informed decision

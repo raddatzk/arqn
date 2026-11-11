@@ -1,0 +1,5 @@
+kind: Data
+name: UnlockCommand
+title: Unlock command
+functions:
+  - F.Unlock

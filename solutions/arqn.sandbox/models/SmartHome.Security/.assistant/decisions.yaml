@@ -1,0 +1,5 @@
+rejected:
+  - proposal: threat:TS.Tenant.Takeover@LockService
+    reason: Assessed once for all services of the vendor in R.Tenant.Takeover of the cloud account.
+  - proposal: threat:TS.Tenant.Takeover@HubService
+    reason: Assessed once for all services of the vendor in R.Tenant.Takeover of the cloud account.

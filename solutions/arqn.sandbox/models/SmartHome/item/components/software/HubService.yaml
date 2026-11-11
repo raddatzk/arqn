@@ -1,0 +1,5 @@
+kind: Component
+name: HubService
+title: Vendor service that stores the households' rules
+runsOn: Cluster
+type: Software

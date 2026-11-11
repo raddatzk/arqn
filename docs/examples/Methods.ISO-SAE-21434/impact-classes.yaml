@@ -1,0 +1,67 @@
+kind: ImpactClass
+name: S
+title: Safety
+levels:
+  - name: S.Negligible
+    title: No injuries
+    rating: Impact.Negligible
+  - name: S.Moderate
+    title: Light and moderate injuries
+    rating: Impact.Moderate
+  - name: S.Major
+    title: Severe and life-threatening injuries (survival probable)
+    rating: Impact.Major
+  - name: S.Severe
+    title: Life-threatening (survival uncertain) or fatal injuries
+    rating: Impact.Severe
+---
+kind: ImpactClass
+name: F
+title: Financial
+levels:
+  - name: F.Negligible
+    title: No or negligible financial consequences
+    rating: Impact.Negligible
+  - name: F.Moderate
+    title: Financial consequences that can be absorbed
+    rating: Impact.Moderate
+  - name: F.Major
+    title: Substantial financial consequences
+    rating: Impact.Major
+  - name: F.Severe
+    title: Financial consequences that threaten the existence of the stakeholder
+    rating: Impact.Severe
+---
+kind: ImpactClass
+name: O
+title: Operational
+levels:
+  - name: O.Negligible
+    title: No noticeable effect on a function
+    rating: Impact.Negligible
+  - name: O.Moderate
+    title: Partial degradation of a function
+    rating: Impact.Moderate
+  - name: O.Major
+    title: Loss of a function
+    rating: Impact.Major
+  - name: O.Severe
+    title: Loss of several important functions
+    rating: Impact.Severe
+---
+kind: ImpactClass
+name: P
+title: Privacy
+levels:
+  - name: P.Negligible
+    title: No or negligible effect on privacy
+    rating: Impact.Negligible
+  - name: P.Moderate
+    title: Disclosure of data of limited sensitivity
+    rating: Impact.Moderate
+  - name: P.Major
+    title: Disclosure of sensitive personal data
+    rating: Impact.Major
+  - name: P.Severe
+    title: Disclosure of highly sensitive personal data linked to a person
+    rating: Impact.Severe

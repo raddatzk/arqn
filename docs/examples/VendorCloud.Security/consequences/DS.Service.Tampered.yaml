@@ -1,0 +1,11 @@
+kind: Consequence
+name: DS.Service.Tampered
+title: A service runs code the vendor did not release
+concerns:
+  - property: I
+    asset: ContainerImage
+impact:
+  S: S.Negligible
+  F: F.Moderate
+  O: O.Major
+  P: P.Moderate

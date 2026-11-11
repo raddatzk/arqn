@@ -1,0 +1,12 @@
+kind: AttackStep
+name: AS.BLE.Sniff
+title: Record BLE traffic between app and lock
+threatClass: InformationDisclosure
+actsOn:
+  - BLE
+feasibility:
+  ET: Day
+  SE: Proficient
+  KoIC: Public
+  WoO: Easy
+  Eq: Standard

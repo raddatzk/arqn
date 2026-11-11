@@ -1,0 +1,17 @@
+kind: RiskLevels
+levels:
+  - name: RV.1
+    title: 1
+    common: CR.VeryLow
+  - name: RV.2
+    title: 2
+    common: CR.Low
+  - name: RV.3
+    title: 3
+    common: CR.Medium
+  - name: RV.4
+    title: 4
+    common: CR.High
+  - name: RV.5
+    title: 5
+    common: CR.Critical

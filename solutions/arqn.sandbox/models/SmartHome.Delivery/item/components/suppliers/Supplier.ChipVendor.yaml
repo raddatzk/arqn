@@ -1,0 +1,4 @@
+kind: Component
+name: Supplier.ChipVendor
+title: Supplier of the Zigbee and Bluetooth chips
+type: Supplier

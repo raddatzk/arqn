@@ -1,0 +1,6 @@
+kind: Requirement
+name: REQ.Sensor.Fresh
+title: The hub accepts each sensor event only once and only from the paired sensor
+controls:
+  - C.Zigbee.LinkKey
+  - C.Sensor.Counter

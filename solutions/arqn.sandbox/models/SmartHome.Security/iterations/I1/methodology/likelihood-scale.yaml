@@ -1,0 +1,10 @@
+kind: LikelihoodScale
+levels:
+  - name: High
+    minScore: 0
+  - name: Medium
+    minScore: 14
+  - name: Low
+    minScore: 20
+  - name: VeryLow
+    minScore: 25

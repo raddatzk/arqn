@@ -1,0 +1,7 @@
+kind: Risk
+name: R.BLE.Pairing
+scenario: TS.BLE.Pairing
+treatment:
+  decision: Reduce
+  rationale: |-
+    Observing the PIN ([[AS.BLE.PinObserve]]) is the easier way in. A one-time PIN per pairing ([[C.BLE.OneTimePin]]) is planned for the next iteration.

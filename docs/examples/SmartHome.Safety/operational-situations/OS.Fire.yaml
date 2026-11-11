@@ -1,0 +1,5 @@
+kind: OperationalSituation
+name: OS.Fire
+title: Fire in the home; the residents have to leave at once
+rating:
+  Exposure: E1

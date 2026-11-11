@@ -1,0 +1,10 @@
+kind: ThreatScenario
+name: TS.AutomationRule.Request.Forged
+title: Attacker sends a request in the name of a client — AutomationRule
+description: |
+  Applies [[TS.Request.Forged]] to [[AutomationRule]]: AutomationRule is an instance of HTTPRequest; TS.Request.Forged acts on HTTPRequest.
+basedOn: TS.Request.Forged
+actsOn:
+  - AutomationRule
+consequences:
+  - DS.Hub.Takeover

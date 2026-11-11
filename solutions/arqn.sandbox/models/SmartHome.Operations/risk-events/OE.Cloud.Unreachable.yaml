@@ -1,0 +1,10 @@
+kind: RiskEvent
+name: OE.Cloud.Unreachable
+title: The hub cannot reach the vendor's cloud (internet or cloud outage)
+likelihood: L.Possible
+actsOn:
+  - HubFirmware
+  - Internet
+consequences:
+  - DS.Automation.Stopped
+  - DS.Events.Lost

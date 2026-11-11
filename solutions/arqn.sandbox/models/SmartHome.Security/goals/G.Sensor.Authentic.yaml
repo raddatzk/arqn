@@ -1,0 +1,7 @@
+kind: Goal
+name: G.Sensor.Authentic
+title: The hub shall act only on events the paired sensor sent, and on each only once
+risks:
+  - R.Sensor.Spoof
+requirements:
+  - REQ.Sensor.Fresh

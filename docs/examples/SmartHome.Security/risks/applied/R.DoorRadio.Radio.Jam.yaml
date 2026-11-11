@@ -1,0 +1,7 @@
+kind: Risk
+name: R.DoorRadio.Radio.Jam
+scenario: TS.DoorRadio.Radio.Jam
+treatment:
+  decision: Retain
+  rationale: |-
+    A silent door sensor sounds the alarm after 60 seconds, see [[C.Hub.Supervision]].

@@ -1,0 +1,6 @@
+kind: Component
+name: DoorSensorFirmware
+title: Firmware of the door sensor
+runsOn: DoorSensor
+instanceOf: SensorFirmware
+type: Software

@@ -1,0 +1,10 @@
+kind: Component
+name: LockController
+title: Lock controller in the door
+type: Hardware
+stores:
+  - DeviceKey
+parts:
+  - name: LockBluetooth
+    title: Bluetooth chip of the lock
+    instanceOf: BluetoothChip

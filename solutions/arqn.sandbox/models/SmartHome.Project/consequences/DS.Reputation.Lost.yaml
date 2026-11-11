@@ -1,0 +1,6 @@
+kind: Consequence
+name: DS.Reputation.Lost
+title: Customers lose trust in the vendor's products
+impact:
+  Cost: Cost.Severe
+  Quality: Quality.Major

@@ -1,0 +1,16 @@
+kind: LikelihoodFactor
+name: KoIC
+title: Knowledge of the item or component
+levels:
+  - name: Public
+    title: Public information
+    value: 0
+  - name: Restricted
+    title: Restricted information
+    value: 3
+  - name: Confidential
+    title: Confidential information
+    value: 7
+  - name: StrictlyConfidential
+    title: Strictly confidential information
+    value: 11

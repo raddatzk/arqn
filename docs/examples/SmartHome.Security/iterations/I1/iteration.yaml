@@ -1,0 +1,15 @@
+kind: Iteration
+title: Initial risk without controls
+model: SmartHome.Security
+closed: 2026-09-15
+closedBy: Alex Example
+tool: arqn 0.1.0
+approvals:
+  - role: CybersecurityManager
+    by: Alex Example
+    date: 2026-09-15
+  - role: ProjectManager
+    by: Sam Sample
+    date: 2026-09-17
+    comment: |-
+      Residual risks discussed in the project board.

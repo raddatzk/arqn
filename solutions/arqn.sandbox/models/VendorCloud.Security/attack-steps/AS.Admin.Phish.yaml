@@ -1,0 +1,13 @@
+kind: AttackStep
+name: AS.Admin.Phish
+title: Phish the sign-in of a tenant administrator
+threatClass: Spoofing
+actsOn:
+  - CloudTenant
+feasibility:
+  ET: Week
+  SE: Proficient
+  KoIC: Public
+  WoO: Easy
+  Eq: Standard
+mitigatedBy: C.Admin.HardwareKey

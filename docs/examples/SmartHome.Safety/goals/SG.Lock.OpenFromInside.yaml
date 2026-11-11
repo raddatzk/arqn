@@ -1,0 +1,5 @@
+kind: Goal
+name: SG.Lock.OpenFromInside
+title: The lock shall always open from inside, also without power or firmware
+risks:
+  - R.Lock.StaysShut.Fire

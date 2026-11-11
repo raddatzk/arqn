@@ -1,0 +1,5 @@
+kind: Consequence
+name: DS.Automation.Stopped
+title: The households' rules stop working
+impact:
+  Availability: Availability.Moderate

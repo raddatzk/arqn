@@ -1,0 +1,9 @@
+kind: Control
+name: C.Zigbee.LinkKey
+title: Each sensor encrypts its frames with its own link key
+feasibility:
+  ET: Month
+  SE: Expert
+  KoIC: Restricted
+  WoO: Difficult
+  Eq: Specialized

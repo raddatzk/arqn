@@ -1,0 +1,11 @@
+kind: ThreatScenario
+name: TS.Radio.Jam
+title: Attacker jams the radio of a device so its events do not arrive
+description: |
+  Written once for the component type [[RadioChip]]; the assistant proposes it for every radio that is an instance of it.
+threatClass: DenialOfService
+actsOn:
+  - RadioChip
+consequences:
+  - DS.Alarm.Suppressed
+threatenedBy: AS.Radio.Jam

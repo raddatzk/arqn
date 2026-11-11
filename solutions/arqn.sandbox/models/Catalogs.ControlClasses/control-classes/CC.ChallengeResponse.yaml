@@ -1,0 +1,13 @@
+kind: ControlClass
+name: CC.ChallengeResponse
+title: Challenge-response with a device key
+description: |
+  The verifier sends a fresh random challenge; the prover answers with a MAC over challenge and message, computed with a key stored on the device.
+
+  The rating is the recommended effort to forge an answer without the key.
+feasibility:
+  ET: HalfYear
+  SE: Expert
+  KoIC: Confidential
+  WoO: Difficult
+  Eq: Specialized

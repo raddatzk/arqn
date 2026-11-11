@@ -1,0 +1,14 @@
+kind: Control
+name: C.BLE.ChallengeResponse
+title: Lock accepts unlock commands only as answer to a fresh challenge
+description: |
+  The lock sends a random nonce; the app answers with a MAC over nonce and command.
+
+  A recorded answer is worthless for the next challenge. The control fails if the device key is extracted, see [[TS.Lock.KeyExtraction]].
+
+  The lock answers only within 300 ms of its challenge; forging an answer in that window needs bespoke radio equipment, so `Eq` is rated above the class's recommendation.
+controlClass: CC.ChallengeResponse
+feasibility:
+  Eq: Bespoke
+threatenedBy:
+  - TS.Lock.KeyExtraction

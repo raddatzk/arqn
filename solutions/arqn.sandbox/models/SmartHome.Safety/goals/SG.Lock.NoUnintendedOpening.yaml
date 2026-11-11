@@ -1,0 +1,5 @@
+kind: Goal
+name: SG.Lock.NoUnintendedOpening
+title: The lock shall not open without an authorized command
+risks:
+  - R.Lock.OpensUnintended.Night

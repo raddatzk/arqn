@@ -1,0 +1,11 @@
+kind: RiskEvent
+name: RE.Supplier.ChipLate
+title: The radio chip supplier delivers the sensors' chips late
+description: |
+  Affects every [[RadioChip]] in the door and window sensors and in the hub.
+likelihood: L.Unlikely
+actsOn:
+  - Supplier.ChipVendor
+  - RadioChip
+consequences:
+  - DS.Launch.Delayed

@@ -1,0 +1,6 @@
+kind: Claim
+name: Cl.Radio.Supervised
+title: Jamming the Zigbee radio is retained; the hub notices silent sensors and sounds the alarm
+risks:
+  - R.HubRadio.Radio.Jam
+  - R.DoorRadio.Radio.Jam

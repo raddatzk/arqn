@@ -1,0 +1,9 @@
+kind: Goal
+name: G.Unlock.Auth
+title: Only authorized users shall be able to open the lock
+risks:
+  - R.BLE.Replay
+  - R.BLE.Pairing
+requirements:
+  - REQ.Unlock.Fresh
+  - REQ.Pairing.Local

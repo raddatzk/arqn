@@ -1,0 +1,6 @@
+kind: Consequence
+name: DS.Certification.Failed
+title: The lock does not get its security certification for the launch
+impact:
+  Schedule: Schedule.Major
+  Quality: Quality.Major

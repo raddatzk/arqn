@@ -1,0 +1,6 @@
+kind: Control
+name: C.Staff.Contractors
+title: Two contractors fix security findings until the release
+status: Planned
+limitsLikelihood:
+  RE.Staff.Shortage: L.Possible

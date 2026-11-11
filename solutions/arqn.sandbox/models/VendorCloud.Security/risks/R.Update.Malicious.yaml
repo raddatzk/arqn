@@ -1,0 +1,7 @@
+kind: Risk
+name: R.Update.Malicious
+scenario: TS.Update.Malicious
+treatment:
+  decision: Retain
+  rationale: |-
+    Signing happens only inside the HSM, see [[C.Update.HSM]].

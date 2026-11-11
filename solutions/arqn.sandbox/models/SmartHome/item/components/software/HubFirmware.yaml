@@ -1,0 +1,12 @@
+kind: Component
+name: HubFirmware
+title: Firmware of the hub
+runsOn: HubLinux
+type: Software
+parts:
+  - name: RuleEngine
+    title: Evaluates sensor events against the household's rules
+    type: Software
+  - name: UpdateAgent
+    title: Checks and installs firmware updates
+    type: Software

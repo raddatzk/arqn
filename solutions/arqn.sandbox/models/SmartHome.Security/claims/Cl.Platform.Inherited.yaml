@@ -1,0 +1,8 @@
+kind: Claim
+name: Cl.Platform.Inherited
+title: Risks applied from the vendor cloud's templates are retained; the platform's controls keep them low, as the cloud's analysis argues in Cl.Cloud.Platform
+risks:
+  - R.AutomationRule.Request.Forged
+  - R.HubService.Image.Tampered
+  - R.FirmwareUpdate.Update.Malicious
+  - R.LockService.Image.Tampered

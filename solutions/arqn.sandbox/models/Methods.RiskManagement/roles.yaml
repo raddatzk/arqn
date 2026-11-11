@@ -1,0 +1,8 @@
+kind: Roles
+roles:
+  - name: RiskOwner
+    title: Risk Owner
+    requiredForClosing: true
+  - name: Management
+    title: Management
+    requiredForClosing: true

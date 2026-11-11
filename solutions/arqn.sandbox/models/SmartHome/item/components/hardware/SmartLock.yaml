@@ -1,0 +1,11 @@
+kind: Component
+name: SmartLock
+title: Smart door lock as installed in the door
+type: Hardware
+parts:
+  - LockController
+  - name: BoltMotor
+    title: Motor that moves the bolt
+    parts:
+      - name: BoltSensor
+        title: Sensor that reports whether the bolt is out

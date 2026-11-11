@@ -1,0 +1,6 @@
+kind: ImpactScale
+levels:
+  - name: Impact.Negligible
+  - name: Impact.Moderate
+  - name: Impact.Major
+  - name: Impact.Severe

@@ -1,0 +1,16 @@
+kind: LikelihoodFactor
+name: SE
+title: Specialist expertise
+levels:
+  - name: Layman
+    title: Layman
+    value: 0
+  - name: Proficient
+    title: Proficient
+    value: 3
+  - name: Expert
+    title: Expert
+    value: 6
+  - name: MultipleExperts
+    title: Multiple experts
+    value: 8

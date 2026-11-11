@@ -1,0 +1,16 @@
+kind: ImpactClass
+name: O
+title: Operational
+levels:
+  - name: O.Negligible
+    title: No noticeable effect on a function
+    rating: Impact.Negligible
+  - name: O.Moderate
+    title: Partial degradation of a function
+    rating: Impact.Moderate
+  - name: O.Major
+    title: Loss of a function
+    rating: Impact.Major
+  - name: O.Severe
+    title: Loss of several important functions
+    rating: Impact.Severe

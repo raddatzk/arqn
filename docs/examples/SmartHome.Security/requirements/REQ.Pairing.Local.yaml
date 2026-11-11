@@ -1,0 +1,6 @@
+kind: Requirement
+name: REQ.Pairing.Local
+title: Pairing a new phone requires someone inside the door
+controls:
+  - C.Lock.PairingButton
+  - C.BLE.RateLimit

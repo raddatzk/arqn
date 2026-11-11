@@ -1,0 +1,9 @@
+kind: Control
+name: C.Image.Signing
+title: The cluster runs only images signed by the release pipeline
+feasibility:
+  ET: HalfYear
+  SE: Expert
+  KoIC: Confidential
+  WoO: Difficult
+  Eq: Specialized

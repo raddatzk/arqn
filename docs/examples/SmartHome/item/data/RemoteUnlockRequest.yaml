@@ -1,0 +1,6 @@
+kind: Data
+name: RemoteUnlockRequest
+title: Request from the app to open the door from afar
+instanceOf: HTTPRequest
+functions:
+  - F.Unlock

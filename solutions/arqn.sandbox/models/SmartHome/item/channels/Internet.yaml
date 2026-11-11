@@ -1,0 +1,42 @@
+kind: Channel
+name: Internet
+title: The household's internet connection
+dataFlows:
+  - name: Internet.App.Service
+    source: MobileApp
+    target: LockService
+    transfers:
+      - RemoteUnlockRequest
+    functions:
+      - F.Unlock
+  - name: Internet.Service.Lock
+    source: LockService
+    target: LockFirmware
+    transfers:
+      - UnlockCommand
+    functions:
+      - F.Unlock
+  - name: Internet.Hub.Gateway
+    source: RuleEngine
+    target: DeviceGateway
+    transfers:
+      - HubMessage
+  - name: Internet.Gateway.Hub
+    source: DeviceGateway
+    target: UpdateAgent
+    transfers:
+      - FirmwareUpdate
+    functions:
+      - F.Update
+  - name: Internet.App.Rules
+    source: MobileApp
+    target: HubService
+    transfers:
+      - AutomationRule
+    functions:
+      - F.Automation
+  - name: Internet.Service.Gateway
+    source: HubService
+    target: DeviceGateway
+    transfers:
+      - HubMessage

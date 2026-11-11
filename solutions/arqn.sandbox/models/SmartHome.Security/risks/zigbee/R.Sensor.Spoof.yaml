@@ -1,0 +1,7 @@
+kind: Risk
+name: R.Sensor.Spoof
+scenario: TS.Sensor.Spoof
+treatment:
+  decision: Reduce
+  rationale: |-
+    Today only the link key stands in the way ([[C.Zigbee.LinkKey]]); numbered events ([[C.Sensor.Counter]]) are planned so that recorded frames cannot be replayed.

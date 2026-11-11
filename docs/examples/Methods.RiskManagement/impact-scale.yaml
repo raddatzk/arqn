@@ -1,0 +1,10 @@
+kind: ImpactScale
+levels:
+  - name: I.Minor
+    value: 1
+  - name: I.Moderate
+    value: 2
+  - name: I.Major
+    value: 3
+  - name: I.Severe
+    value: 4

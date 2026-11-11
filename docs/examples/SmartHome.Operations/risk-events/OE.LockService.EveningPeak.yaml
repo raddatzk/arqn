@@ -1,0 +1,8 @@
+kind: RiskEvent
+name: OE.LockService.EveningPeak
+title: Load peak on the lock service in the evening, when residents come home
+likelihood: L.Likely
+actsOn:
+  - LockService
+consequences:
+  - DS.RemoteUnlock.Slow

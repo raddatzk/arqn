@@ -1,0 +1,5 @@
+kind: Consequence
+name: DS.Residents.Trapped
+title: The residents cannot leave the home in an emergency
+impact:
+  Severity: Severity.S3

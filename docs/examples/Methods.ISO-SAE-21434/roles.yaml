@@ -1,0 +1,10 @@
+kind: Roles
+roles:
+  - name: CybersecurityManager
+    title: Cybersecurity Manager
+    requiredForClosing: true
+  - name: ProjectManager
+    title: Project Manager
+    requiredForClosing: true
+  - name: CybersecurityAssessor
+    title: Cybersecurity Assessor

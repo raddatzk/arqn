@@ -1,0 +1,4 @@
+kind: Component
+name: RadioChip
+title: Zigbee radio chip the vendor builds into its devices
+type: Hardware

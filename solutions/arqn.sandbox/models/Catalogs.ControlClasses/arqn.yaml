@@ -1,0 +1,5 @@
+model: Catalogs.ControlClasses
+id: be2865fa-492c-4cec-b861-3df270cfa26e
+methodology: Methods.ISO-SAE-21434
+languages:
+  - arqn.core

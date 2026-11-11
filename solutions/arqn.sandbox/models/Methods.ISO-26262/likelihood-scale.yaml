@@ -1,0 +1,70 @@
+kind: LikelihoodScale
+factors:
+  - Exposure
+  - Controllability
+levels:
+  - name: EC7
+    title: E + C = 7
+    minScore: 7
+    value: 7
+  - name: EC6
+    title: E + C = 6
+    minScore: 6
+    value: 6
+  - name: EC5
+    title: E + C = 5
+    minScore: 5
+    value: 5
+  - name: EC4
+    title: E + C = 4
+    minScore: 4
+    value: 4
+  - name: EC3
+    title: E + C = 3
+    minScore: 3
+    value: 3
+  - name: EC2
+    title: E + C = 2
+    minScore: 2
+    value: 2
+  - name: EC0
+    title: E0 or C0
+    minScore: -100
+    value: -100
+---
+kind: LikelihoodFactor
+name: Exposure
+title: Exposure — how often the operational situation occurs
+levels:
+  - name: E0
+    title: Incredible
+    value: -20
+  - name: E1
+    title: Very low probability
+    value: 1
+  - name: E2
+    title: Low probability
+    value: 2
+  - name: E3
+    title: Medium probability
+    value: 3
+  - name: E4
+    title: High probability
+    value: 4
+---
+kind: LikelihoodFactor
+name: Controllability
+title: Controllability — whether the people involved can avoid the harm
+levels:
+  - name: C0
+    title: Controllable in general
+    value: -20
+  - name: C1
+    title: Simply controllable
+    value: 1
+  - name: C2
+    title: Normally controllable
+    value: 2
+  - name: C3
+    title: Difficult to control or uncontrollable
+    value: 3

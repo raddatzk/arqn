@@ -1,0 +1,6 @@
+kind: Control
+name: C.OneTimePin.First
+title: The one-time PIN comes first in the next iteration of the lock firmware
+status: Planned
+limitsLikelihood:
+  RE.OneTimePin.Late: L.Unlikely

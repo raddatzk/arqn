@@ -1,0 +1,10 @@
+kind: ThreatScenario
+name: TS.FirmwareUpdate.Update.Malicious
+title: Attacker gets a manipulated update installed on devices — FirmwareUpdate
+description: |
+  Applies [[TS.Update.Malicious]] to [[FirmwareUpdate]]: FirmwareUpdate is an instance of UpdatePackage; TS.Update.Malicious acts on UpdatePackage.
+basedOn: TS.Update.Malicious
+actsOn:
+  - FirmwareUpdate
+consequences:
+  - DS.Hub.Takeover

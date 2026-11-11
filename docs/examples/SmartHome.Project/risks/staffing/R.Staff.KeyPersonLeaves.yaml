@@ -1,0 +1,7 @@
+kind: Risk
+name: R.Staff.KeyPersonLeaves
+scenario: RE.Staff.KeyPersonLeaves
+treatment:
+  decision: Reduce
+  rationale: |-
+    A second engineer pairs on the lock firmware from the next sprint.

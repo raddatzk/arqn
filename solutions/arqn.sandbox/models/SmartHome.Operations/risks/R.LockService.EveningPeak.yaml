@@ -1,0 +1,7 @@
+kind: Risk
+name: R.LockService.EveningPeak
+scenario: OE.LockService.EveningPeak
+treatment:
+  decision: Reduce
+  rationale: |-
+    Remote unlock is a core function; the service gets autoscaling on the cluster before the launch.

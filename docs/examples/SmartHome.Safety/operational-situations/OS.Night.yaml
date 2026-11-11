@@ -1,0 +1,5 @@
+kind: OperationalSituation
+name: OS.Night
+title: Night; the residents are asleep
+rating:
+  Exposure: E4

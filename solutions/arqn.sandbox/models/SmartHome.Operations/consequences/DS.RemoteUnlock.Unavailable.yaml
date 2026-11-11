@@ -1,0 +1,5 @@
+kind: Consequence
+name: DS.RemoteUnlock.Unavailable
+title: Residents cannot unlock from afar
+impact:
+  Availability: Availability.Major

@@ -1,0 +1,13 @@
+kind: ControlClass
+name: CC.AuthenticatedEncryption
+title: Authenticated encryption, state of the art
+description: |
+  Data in transit is encrypted and integrity-protected with current algorithms and fresh session keys.
+
+  The rating is the recommended effort to read or alter protected data without the key. Legacy variants are weaker and need their own class or an override in the control.
+feasibility:
+  ET: MoreThanHalfYear
+  SE: MultipleExperts
+  KoIC: Public
+  WoO: Difficult
+  Eq: MultipleBespoke

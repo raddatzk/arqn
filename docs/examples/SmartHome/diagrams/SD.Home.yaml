@@ -1,0 +1,4 @@
+kind: SystemDiagram
+name: SD.Home
+title: Devices in the home and the vendor cloud
+root: Home

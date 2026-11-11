@@ -1,0 +1,7 @@
+kind: Risk
+name: R.LockService.CertificateExpired
+scenario: OE.LockService.CertificateExpired
+treatment:
+  decision: Retain
+  rationale: |-
+    Renewal is automated; an expiry would show in the service's monitoring within minutes.

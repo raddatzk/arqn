@@ -1,0 +1,9 @@
+kind: RiskEvent
+name: RE.Staff.Shortage
+title: Too few developers to fix security findings before the release
+likelihood: L.Likely
+actsOn:
+  - WP.Firmware
+consequences:
+  - DS.Launch.Delayed
+  - DS.Budget.Overrun

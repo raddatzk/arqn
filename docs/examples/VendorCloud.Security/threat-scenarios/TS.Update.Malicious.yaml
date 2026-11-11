@@ -1,0 +1,9 @@
+kind: ThreatScenario
+name: TS.Update.Malicious
+title: Attacker gets a manipulated update installed on devices
+threatClass: Tampering
+actsOn:
+  - UpdatePackage
+consequences:
+  - DS.Fleet.Compromised
+threatenedBy: AS.Update.KeyTheft

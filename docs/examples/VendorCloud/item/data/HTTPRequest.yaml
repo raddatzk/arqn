@@ -1,0 +1,3 @@
+kind: Data
+name: HTTPRequest
+title: Request to a service through the cluster's ingress

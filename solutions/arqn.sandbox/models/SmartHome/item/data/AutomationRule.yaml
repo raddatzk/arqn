@@ -1,0 +1,6 @@
+kind: Data
+name: AutomationRule
+title: A household's rule, e.g. sound the alarm when a door opens while armed
+instanceOf: HTTPRequest
+functions:
+  - F.Automation

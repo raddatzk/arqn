@@ -1,0 +1,8 @@
+kind: RiskEvent
+name: OE.LockService.CertificateExpired
+title: The lock service's server certificate expires unnoticed
+likelihood: L.Unlikely
+actsOn:
+  - LockService
+consequences:
+  - DS.RemoteUnlock.Unavailable

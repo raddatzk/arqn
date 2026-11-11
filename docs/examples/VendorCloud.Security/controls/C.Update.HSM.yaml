@@ -1,0 +1,9 @@
+kind: Control
+name: C.Update.HSM
+title: The signing key never leaves a hardware security module
+feasibility:
+  ET: MoreThanHalfYear
+  SE: MultipleExperts
+  KoIC: StrictlyConfidential
+  WoO: Difficult
+  Eq: MultipleBespoke

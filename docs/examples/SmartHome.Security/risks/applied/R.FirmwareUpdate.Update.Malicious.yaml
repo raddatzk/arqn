@@ -1,0 +1,7 @@
+kind: Risk
+name: R.FirmwareUpdate.Update.Malicious
+scenario: TS.FirmwareUpdate.Update.Malicious
+treatment:
+  decision: Retain
+  rationale: |-
+    The hub installs only updates signed in the cloud's HSM, see [[C.Update.HSM]].

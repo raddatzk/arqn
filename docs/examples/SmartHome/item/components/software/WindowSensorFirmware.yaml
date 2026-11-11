@@ -1,0 +1,6 @@
+kind: Component
+name: WindowSensorFirmware
+title: Firmware of the window sensor
+runsOn: WindowSensor
+instanceOf: SensorFirmware
+type: Software

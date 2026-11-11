@@ -1,0 +1,5 @@
+kind: Data
+name: DeviceKey
+title: Key that lock and app agree on when pairing
+functions:
+  - F.Unlock

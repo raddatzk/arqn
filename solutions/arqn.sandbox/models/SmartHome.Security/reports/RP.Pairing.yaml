@@ -1,0 +1,28 @@
+kind: Report
+name: RP.Pairing
+title: Pairing a foreign phone
+description: |
+  How an attacker could pair a phone that is not the owner's, which controls stand in the way and what risk remains.
+content:
+  - kind: ContentsBlock
+  - kind: TextBlock
+    text: |
+      # Scope
+
+      The lock pairs with a phone over Bluetooth Low Energy. Pairing agrees on the [[DeviceKey]] that every later unlock command depends on. This report covers only the pairing; the decision on the remaining risk is in [[R.BLE.Pairing]].
+  - kind: DiagramBlock
+    diagram: SD.Lock
+  - kind: AttackTreeBlock
+    of: TS.BLE.Pairing
+  - kind: TableBlock
+    of: Controls
+  - kind: TableBlock
+    of: Risks
+  - kind: RiskChartBlock
+  - kind: DetailsBlock
+    elements:
+      - TS.BLE.Pairing
+      - C.BLE.RateLimit
+      - C.Lock.PairingButton
+      - C.BLE.OneTimePin
+      - R.BLE.Pairing

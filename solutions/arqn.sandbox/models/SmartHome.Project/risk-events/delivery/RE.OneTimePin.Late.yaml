@@ -1,0 +1,10 @@
+kind: RiskEvent
+name: RE.OneTimePin.Late
+title: The one-time PIN is not ready for the release
+description: |
+  [[R.BLE.Pairing]] is to be reduced by [[C.BLE.OneTimePin]]; without it the lock keeps a pairing risk the certification does not accept.
+likelihood: L.Possible
+actsOn:
+  - D.OneTimePin
+consequences:
+  - DS.Certification.Failed

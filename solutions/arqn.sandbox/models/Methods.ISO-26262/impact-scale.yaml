@@ -1,0 +1,10 @@
+kind: ImpactScale
+levels:
+  - name: S0
+    value: -100
+  - name: S1
+    value: 1
+  - name: S2
+    value: 2
+  - name: S3
+    value: 3

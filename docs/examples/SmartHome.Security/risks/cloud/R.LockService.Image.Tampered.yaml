@@ -1,0 +1,7 @@
+kind: Risk
+name: R.LockService.Image.Tampered
+scenario: TS.LockService.Image.Tampered
+treatment:
+  decision: Retain
+  rationale: |-
+    The platform's [[C.Image.Signing]] keeps unreleased code off the cluster.

@@ -1,0 +1,3 @@
+kind: Data
+name: ContainerImage
+title: Image a service runs

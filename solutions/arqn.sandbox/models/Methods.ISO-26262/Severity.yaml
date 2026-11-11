@@ -1,0 +1,16 @@
+kind: ImpactClass
+name: Severity
+title: Severity of the harm to people
+levels:
+  - name: Severity.S0
+    title: No injuries
+    rating: S0
+  - name: Severity.S1
+    title: Light and moderate injuries
+    rating: S1
+  - name: Severity.S2
+    title: Severe and life-threatening injuries (survival probable)
+    rating: S2
+  - name: Severity.S3
+    title: Life-threatening injuries (survival uncertain) or fatal injuries
+    rating: S3

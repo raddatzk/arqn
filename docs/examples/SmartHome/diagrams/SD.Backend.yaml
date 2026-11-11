@@ -1,0 +1,5 @@
+kind: SystemDiagram
+name: SD.Backend
+title: The rule service and what it talks to
+root: HubService
+view: Application

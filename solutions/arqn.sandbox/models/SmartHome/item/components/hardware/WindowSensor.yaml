@@ -1,0 +1,8 @@
+kind: Component
+name: WindowSensor
+title: Contact sensor at the terrace window
+type: Hardware
+parts:
+  - name: WindowRadio
+    title: Zigbee radio of the window sensor
+    instanceOf: RadioChip

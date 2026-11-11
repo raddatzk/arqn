@@ -1,0 +1,7 @@
+kind: Control
+name: C.Hub.EventQueue
+title: The hub keeps sensor events until the cloud is reachable again
+status: Planned
+limitsImpact:
+  DS.Events.Lost:
+    DataLoss: DataLoss.Minor

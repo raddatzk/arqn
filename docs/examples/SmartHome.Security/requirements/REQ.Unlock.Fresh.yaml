@@ -1,0 +1,5 @@
+kind: Requirement
+name: REQ.Unlock.Fresh
+title: The lock accepts each unlock command only once
+controls:
+  - C.BLE.ChallengeResponse

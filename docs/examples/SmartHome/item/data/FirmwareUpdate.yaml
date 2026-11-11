@@ -1,0 +1,6 @@
+kind: Data
+name: FirmwareUpdate
+title: Firmware update for the hub
+instanceOf: UpdatePackage
+functions:
+  - F.Update

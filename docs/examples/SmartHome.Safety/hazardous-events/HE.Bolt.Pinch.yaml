@@ -1,0 +1,10 @@
+kind: HazardousEvent
+name: HE.Bolt.Pinch
+title: The bolt moves out while a finger is in the strike plate
+situation: OS.Door.Closing
+actsOn:
+  - BoltMotor
+rating:
+  Controllability: C2
+consequences:
+  - DS.Finger.Pinched

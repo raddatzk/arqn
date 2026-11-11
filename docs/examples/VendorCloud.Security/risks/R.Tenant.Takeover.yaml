@@ -1,0 +1,7 @@
+kind: Risk
+name: R.Tenant.Takeover
+scenario: TS.Tenant.Takeover
+treatment:
+  decision: Retain
+  rationale: |-
+    With [[C.Admin.HardwareKey]] a phished password alone does not sign in.

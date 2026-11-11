@@ -1,0 +1,6 @@
+model: VendorCloud
+id: 08baf1f9-c4e9-4fbd-a4eb-2aac2aa6b3c6
+languages:
+  - arqn.core
+imports:
+  - Catalogs.ComponentTypes

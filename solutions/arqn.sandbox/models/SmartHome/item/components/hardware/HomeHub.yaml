@@ -1,0 +1,8 @@
+kind: Component
+name: HomeHub
+title: Smart home hub in the living room
+type: Hardware
+parts:
+  - MainBoard
+  - name: PowerSupply
+    title: Mains adapter with a backup battery

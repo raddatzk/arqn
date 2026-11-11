@@ -1,0 +1,9 @@
+kind: Control
+name: C.Admin.HardwareKey
+title: Administrators sign in with a hardware security key
+feasibility:
+  ET: HalfYear
+  SE: Expert
+  KoIC: Restricted
+  WoO: Difficult
+  Eq: Bespoke

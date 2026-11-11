@@ -1,0 +1,8 @@
+kind: SecurityProperties
+properties:
+  - name: C
+    title: Confidentiality
+  - name: I
+    title: Integrity
+  - name: A
+    title: Availability

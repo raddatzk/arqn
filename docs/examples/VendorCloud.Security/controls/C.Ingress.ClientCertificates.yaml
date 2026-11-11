@@ -1,0 +1,9 @@
+kind: Control
+name: C.Ingress.ClientCertificates
+title: The ingress accepts only clients with a certificate the vendor issued
+feasibility:
+  ET: Month
+  SE: Expert
+  KoIC: Restricted
+  WoO: Moderate
+  Eq: Specialized

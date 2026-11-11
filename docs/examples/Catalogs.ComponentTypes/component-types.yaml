@@ -1,0 +1,11 @@
+kind: ComponentTypes
+types:
+  - name: Hardware
+    title: Devices, boards and chips
+  - name: Platform
+    title: Infrastructure something else runs on, such as a cloud cluster or an operating system
+    hosted: true
+  - name: Software
+    title: The item's own application, such as apps, firmware and services
+    layer: Application
+    hosted: true

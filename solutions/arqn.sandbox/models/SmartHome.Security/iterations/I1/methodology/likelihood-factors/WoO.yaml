@@ -1,0 +1,16 @@
+kind: LikelihoodFactor
+name: WoO
+title: Window of opportunity
+levels:
+  - name: Unlimited
+    title: Unlimited
+    value: 0
+  - name: Easy
+    title: Easy
+    value: 1
+  - name: Moderate
+    title: Moderate
+    value: 4
+  - name: Difficult
+    title: Difficult
+    value: 10

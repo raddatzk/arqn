@@ -1,0 +1,9 @@
+model: SmartHome.Operations
+id: 19fab123-30e6-4729-93a8-81d7f517c27d
+methodology: Methods.RiskManagement
+architecture: SmartHome
+languages:
+  - arqn.core
+iteration:
+  name: O1
+  title: Operations at launch

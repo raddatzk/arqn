@@ -1,0 +1,24 @@
+kind: AttackStep
+name: AS.BLE.Replay
+title: Replay a recorded unlock command
+threatClass: Spoofing
+actsOn:
+  - BLE
+refinedBy:
+  and:
+    - AS.BLE.Sniff
+    - AS.BLE.Proximity
+mitigatedBy: C.BLE.ChallengeResponse
+---
+kind: AttackStep
+name: AS.BLE.Sniff
+title: Record BLE traffic between app and lock
+threatClass: InformationDisclosure
+actsOn:
+  - BLE
+feasibility:
+  ET: Day
+  SE: Proficient
+  KoIC: Public
+  WoO: Easy
+  Eq: Standard

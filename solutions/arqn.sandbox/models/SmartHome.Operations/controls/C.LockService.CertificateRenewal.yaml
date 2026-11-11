@@ -1,0 +1,5 @@
+kind: Control
+name: C.LockService.CertificateRenewal
+title: The certificate is renewed automatically a month before it expires
+limitsLikelihood:
+  OE.LockService.CertificateExpired: L.Rare

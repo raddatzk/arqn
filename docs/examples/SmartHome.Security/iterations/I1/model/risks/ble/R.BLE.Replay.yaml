@@ -1,0 +1,7 @@
+kind: Risk
+name: R.BLE.Replay
+scenario: TS.BLE.Replay
+treatment:
+  decision: Reduce
+  rationale: |-
+    Without controls a recorded unlock command can be replayed at any time. Reduce by authenticating each unlock command.

@@ -1,0 +1,9 @@
+kind: ThreatScenario
+name: TS.Image.Tampered
+title: Attacker gets a manipulated image to run on the cluster
+threatClass: Tampering
+actsOn:
+  - Cluster
+consequences:
+  - DS.Service.Tampered
+threatenedBy: AS.Registry.Push

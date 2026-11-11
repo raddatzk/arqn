@@ -1,0 +1,4 @@
+kind: Component
+name: Team.Cloud
+title: Cloud team
+instanceOf: DevelopmentTeam

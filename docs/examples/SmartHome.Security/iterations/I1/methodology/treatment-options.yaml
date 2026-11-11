@@ -1,0 +1,6 @@
+kind: TreatmentOptions
+options:
+  - name: Avoid
+  - name: Reduce
+  - name: Share
+  - name: Retain

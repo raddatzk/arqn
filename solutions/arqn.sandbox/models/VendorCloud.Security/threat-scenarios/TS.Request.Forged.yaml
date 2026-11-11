@@ -1,0 +1,9 @@
+kind: ThreatScenario
+name: TS.Request.Forged
+title: Attacker sends a request in the name of a client
+threatClass: Spoofing
+actsOn:
+  - HTTPRequest
+consequences:
+  - DS.Service.Misused
+threatenedBy: AS.Request.Forge

@@ -1,0 +1,13 @@
+kind: AttackStep
+name: AS.Zigbee.Sniff
+title: Record Zigbee traffic from outside the house
+threatClass: InformationDisclosure
+actsOn:
+  - Zigbee
+feasibility:
+  ET: Day
+  SE: Proficient
+  KoIC: Public
+  WoO: Easy
+  Eq: Standard
+mitigatedBy: C.Zigbee.LinkKey

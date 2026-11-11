@@ -1,0 +1,5 @@
+kind: Component
+name: HubLinux
+title: Embedded Linux of the hub
+runsOn: HubSoC
+type: Platform

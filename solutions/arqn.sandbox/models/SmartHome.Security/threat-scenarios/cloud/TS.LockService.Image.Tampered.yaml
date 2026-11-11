@@ -1,0 +1,12 @@
+kind: ThreatScenario
+name: TS.LockService.Image.Tampered
+title: Attacker gets a manipulated image to run on the cluster — LockService
+description: |
+  Applies [[TS.Image.Tampered]] to [[LockService]]: LockService runs on Cluster; TS.Image.Tampered acts on Cluster.
+
+  A manipulated lock service can send unlock commands for any lock.
+basedOn: TS.Image.Tampered
+actsOn:
+  - LockService
+consequences:
+  - DS.Unlock.Unauthorized

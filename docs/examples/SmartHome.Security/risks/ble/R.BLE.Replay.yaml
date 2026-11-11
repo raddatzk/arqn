@@ -1,0 +1,7 @@
+kind: Risk
+name: R.BLE.Replay
+scenario: TS.BLE.Replay
+treatment:
+  decision: Retain
+  rationale: |-
+    Residual risk after [[C.BLE.ChallengeResponse]] is acceptable: a replay now requires extracting the device key, see [[TS.Lock.KeyExtraction]].

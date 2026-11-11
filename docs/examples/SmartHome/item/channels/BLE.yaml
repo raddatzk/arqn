@@ -1,0 +1,11 @@
+kind: Channel
+name: BLE
+title: Bluetooth Low Energy
+dataFlows:
+  - name: BLE.App.Lock
+    source: MobileApp
+    target: LockFirmware
+    transfers:
+      - UnlockCommand
+    functions:
+      - F.Unlock

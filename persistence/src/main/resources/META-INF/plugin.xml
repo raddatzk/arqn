@@ -1,0 +1,51 @@
+<idea-plugin>
+  <id>arqn.persistence</id>
+  <name>arqn Persistence</name>
+  <version>0.1.0-SNAPSHOT</version>
+  <vendor>arqn</vendor>
+  <description>Stores arqn models as a folder of readable YAML files, one file per element.</description>
+  <idea-version since-build="261"/>
+  <depends>jetbrains.mps.core</depends>
+  <!-- Without a module dependency the platform treats the plugin as IntelliJ-IDEA-only and skips it in MPS. -->
+  <depends>com.intellij.modules.mps</depends>
+  <!-- Description tabs: [[ completion in the platform's Markdown editor, when that plugin is present. -->
+  <depends optional="true" config-file="arqn-markdown.xml">org.intellij.plugins.markdown</depends>
+
+  <extensions defaultExtensionNs="com.intellij">
+    <!-- Model root type "arqn": analysis solutions declare <modelRoot type="arqn"> and get only arqn YAML models.
+         The ModelFactory is used by the root directly and is deliberately not registered, so it does not appear
+         as a storage format for ordinary (XML) model roots. -->
+    <mps.modelRootFactory rootType="arqn" className="arqn.persistence.ArqnModelRootFactory"/>
+    <!-- Module properties: MPS's generic editor for file-based roots (content path + source roots). -->
+    <mps.modelRootEntry rootType="arqn" title="&amp;arqn"
+                        className="jetbrains.mps.ide.ui.dialogs.properties.roots.editors.FileBasedModelRootEntryFactory"/>
+    <!-- Unsaved changes vs. changes on disk: merged element by element instead of MPS's whole-model choice. -->
+    <postStartupActivity implementation="arqn.persistence.ArqnConflictInstaller"/>
+    <notificationGroup id="arqn" displayType="BALLOON"/>
+    <!-- Attack trees and the item, drawn on request, read-only (language design §8a). -->
+    <toolWindow id="arqn Diagram" anchor="right" icon="AllIcons.Actions.ShowAsTree"
+                factoryClass="arqn.editor.DiagramToolWindowFactory"/>
+    <!-- Every risk of an analysis with its treatment, iteration by iteration, and what changed (format spec §10). -->
+    <toolWindow id="arqn Risks" anchor="bottom" icon="AllIcons.Nodes.DataTables"
+                factoryClass="arqn.editor.RisksToolWindowFactory"/>
+  </extensions>
+
+  <actions>
+    <!-- Visible only for modules with an arqn root. Inserted into the solution "New" menu by ArqnActionInstaller:
+         that MPS group does not exist yet when plugin.xml is processed, so <add-to-group> cannot be used. -->
+    <action id="arqn.persistence.NewArqnModel" class="arqn.persistence.NewArqnModelAction"
+            text="arqn Model" description="Create an arqn analysis model (YAML)"/>
+    <action id="arqn.analysis.ShowResults" class="arqn.analysis.ShowResultsAction"
+            text="arqn: Show Results" description="Compute attack feasibility, impact and risk of this model"/>
+    <action id="arqn.analysis.Register" class="arqn.analysis.RegisterAction"
+            text="arqn: Risk Register..." description="All risks of this model and the analyses it imports, on one level scale, with filters"/>
+    <action id="arqn.assistant.Proposals" class="arqn.assistant.AssistantAction"
+            text="arqn: Assistant Proposals..." description="Threats from imported templates and missing risks, to accept or reject"/>
+    <action id="arqn.analysis.CloseIteration" class="arqn.analysis.CloseIterationAction"
+            text="arqn: Close Iteration..." description="Snapshot the open iteration with frozen results and open the next one"/>
+  </actions>
+
+  <applicationListeners>
+    <listener class="arqn.persistence.ArqnActionInstaller" topic="jetbrains.mps.plugins.PluginReloadingListener"/>
+  </applicationListeners>
+</idea-plugin>

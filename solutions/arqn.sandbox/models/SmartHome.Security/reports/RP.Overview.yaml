@@ -1,0 +1,23 @@
+kind: Report
+name: RP.Overview
+title: Smart home — overview
+description: |
+  The smart lock, the hub with its sensors and the vendor cloud they rely on: architecture, threats and risks.
+content:
+  - kind: ContentsBlock
+  - kind: TextBlock
+    text: |
+      # Scope
+
+      The [[SmartLock]] opens on commands from the [[MobileApp]], nearby over BLE or from afar through the [[LockService]]. The [[HomeHub]] collects events from contact sensors over Zigbee and sounds the alarm. Households edit their rules in the [[MobileApp]]; the vendor's [[HubService]] keeps them and hands them to the hub through the device cloud. The cloud is described once in the template `VendorCloud`; this analysis applies its threats where the lock and the hub depend on it.
+  - kind: DiagramBlock
+    diagram: SD.Home
+  - kind: DiagramBlock
+    diagram: SD.Home.Software
+  - kind: TableBlock
+    of: Components
+  - kind: TableBlock
+    of: ThreatScenarios
+  - kind: TableBlock
+    of: Risks
+  - kind: RiskChartBlock

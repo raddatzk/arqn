@@ -1,0 +1,9 @@
+kind: ThreatScenario
+name: TS.Routine.Observed
+title: Attacker records sensor events and learns the household's routine
+threatClass: InformationDisclosure
+actsOn:
+  - SensorEvent
+consequences:
+  - DS.Routine.Leaked
+threatenedBy: AS.Zigbee.Sniff
